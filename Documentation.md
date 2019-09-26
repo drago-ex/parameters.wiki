@@ -1,10 +1,9 @@
 ## Register extension
 ```
+## In presenter use inject class.
 extensions:
 	- Drago\Parameters\ParametersExtension
 ```
-
-and in presenter use inject class.
 
 ## Path to application directory
 ```php
