@@ -1,6 +1,6 @@
 ## Register extension
 ```
-## in presenter use inject class
+## in presenter use inject
 extensions:
 	- Drago\Parameters\ParametersExtension
 ```
