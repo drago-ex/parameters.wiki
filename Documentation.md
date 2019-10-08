@@ -3,7 +3,7 @@
 Use the inject class in the presenter.
 ```
 extensions:
-	- Drago\Parameters\ParametersExtension
+	- Drago\Parameters\DI\ParametersExtension(%appDir%, %wwwDir%, %tempDir%)
 ```
 
 **Path to application directory**
@@ -21,7 +21,3 @@ $this->getWwwDir();
 $this->getTempDir();
 ```
 
-**Path to vendor directory**
-```php
-$this->getVendorDir();
-```
